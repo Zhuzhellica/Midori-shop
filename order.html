@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Заказать — Midori Shop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="order.css" />
+</head>
+<body>
+  <div class="page-fade"></div>
+
+  <header class="inner-hero">
+    <div class="inner-hero-overlay"></div>
+
+    <div class="container inner-hero-inner">
+      <div class="topbar">
+        <a href="index.html" class="logo">Midori Shop</a>
+
+        <nav class="nav">
+          <a href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="order.html">Заказать</a>
+        </nav>
+      </div>
+
+      <div class="inner-hero-content">
+        <p class="hero-kicker">оформление заказа</p>
+        <h1>Заявка на заказ</h1>
+        <p class="inner-hero-text">
+          Можно заполнить только главное. Всё остальное уточним в переписке.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="order-section">
+    <div class="container">
+      <div class="order-layout">
+        <section class="order-card">
+          <form class="order-form">
+            <div class="form-grid">
+              <div class="field">
+                <label for="interest">Что интересует</label>
+                <select id="interest" name="interest">
+                  <option selected>Выбрать (необязательно)</option>
+                  <option>Midori Soap</option>
+                  <option>Midori Home</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="direction">Какой товар</label>
+                <select id="direction" name="direction">
+                  <option selected>Выбрать (необязательно)</option>
+                  <option>Салфетка 12 см</option>
+                  <option>Салфетка 20 см</option>
+                  <option>Салфетка 30 см</option>
+                  <option>Корзинка под сладости 16*6см</option>
+                  <option>Корзинка интерьерная 20*12 см</option>
+                  <option>Корзина для хранения 25*15см</option>
+                  <option>Хлебница овал 30*10*5см</option>
+                  <option>Мыло мини (куб/тыква) 25гр</option>
+                  <option>Мыло овал 75гр</option>
+                  <option>Мыло массажное 150гр</option>
+                  <option>Мыло свинки/лапки 65гр</option>
+                  <option>Мыло ёлка 150гр</option>
+                  <option>Скраб 250 гр эко (без всего)</option>
+                  <option>Скраб 250гр</option>
+                  <option>Скраб 500гр</option>
+                  <option>Набор массажное мыло + скраб 250гр</option>
+                  <option>Набор дуэт (2 салф по 12 см)</option>
+                  <option>Набор праздничный (2 салф по 12+ 2 по 20 см)</option>
+                  <option>Набор большой (2 салф по 12+ 2 салф по 30+ 1 хлебница)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="size">Размер / объём / формат</label>
+                <input
+                  id="size"
+                  name="size"
+                  type="text"
+                  placeholder="Например: 250 г, 500 г, 3 размера, большой набор"
+                />
+              </div>
+
+              <div class="field">
+                <label for="details">Цвет / запах / пожелания</label>
+                <input
+                  id="details"
+                  name="details"
+                  type="text"
+                  placeholder="Например: лавандовый, беж"
+                />
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label for="comment">Комментарий</label>
+              <textarea
+                id="comment"
+                name="comment"
+                placeholder="Например: нужны 2 подставки, мыло в подарок, сроки, предпочтения по цвету и т.д."
+              ></textarea>
+            </div>
+
+            <div class="message-preview">
+              <p>
+                Начало сообщения будет таким:
+                <strong>«Здравствуйте, хочу оформить заказ с сайта Midori Shop...»</strong>
+              </p>
+            </div>
+
+            <div class="form-actions">
+              <a href="https://t.me/adra_kadabra_tish" class="hero-btn order-btn" target="_blank">
+                Написать в Telegram
+              </a>
+              <button type="button" class="outline-btn copy-btn">Скопировать текст</button>
+            </div>
+
+            <p class="form-note">
+              Если Telegram не открылся — нажми «Скопировать текст» и отправь сообщение вручную.
+            </p>
+          </form>
+        </section>
+
+        <aside class="info-card">
+          <h2>Важно</h2>
+
+          <ul class="info-list">
+            <li>
+              <strong>Оплата:</strong> пошив и изготовление мыла начинаются только после
+              <strong>50% оплаты</strong>.
+            </li>
+            <li>
+              <strong>Остаток:</strong> оставшаяся сумма оплачивается перед отправкой заказа.
+            </li>
+            <li>
+              <strong>Доставка:</strong> возможна любой ТК, стоимость рассчитывается по тарифу до
+              получателя, но <strong>не менее 300 ₽</strong> из-за упаковки.
+            </li>
+            <li>
+              <strong>Упаковка:</strong> в стоимость доставки входит упаковка, чтобы заказ приехал
+              аккуратно и безопасно.
+            </li>
+            <li>
+              <strong>Уточнение деталей:</strong> размеры, запахи, объёмы, цвет, формат набора и
+              наличие обсуждаются в переписке.
+            </li>
+          </ul>
+
+          <div class="info-links">
+            <a href="https://t.me/adra_kadabra_tish" target="_blank" class="social-btn">Открыть Telegram</a>
+            <a href="https://vk.com/id1106307544" target="_blank" class="social-btn">Написать в ВК</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
